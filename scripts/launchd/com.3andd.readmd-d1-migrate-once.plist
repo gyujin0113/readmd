@@ -8,7 +8,7 @@
   <array>
     <string>/bin/bash</string>
     <string>-c</string>
-    <string>/Users/gyujin/주식회사쓰리앤디/readmd/scripts/d1-migrate-remote.sh; launchctl bootout gui/$(id -u)/com.3andd.readmd-d1-migrate-once; rm -f ~/Library/LaunchAgents/com.3andd.readmd-d1-migrate-once.plist</string>
+    <string>/Users/gyujin/쓰리앤디/15_readmd/scripts/d1-migrate-remote.sh; launchctl bootout gui/$(id -u)/com.3andd.readmd-d1-migrate-once; rm -f ~/Library/LaunchAgents/com.3andd.readmd-d1-migrate-once.plist</string>
   </array>
   <key>StartCalendarInterval</key>
   <dict><key>Month</key><integer>11</integer><key>Day</key><integer>6</integer><key>Hour</key><integer>9</integer><key>Minute</key><integer>10</integer></dict>
